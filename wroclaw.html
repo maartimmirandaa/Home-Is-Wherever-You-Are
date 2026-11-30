@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wrocław, Polónia</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <nav class="navbar" aria-label="Navegação principal">
+    <a href="index.html" class="logo">Home is<br>wherever<br>you are</a>
+    <button class="hamburguer" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-principal">☰</button>
+    <ul class="nav-links" id="menu-principal">
+      <li><a href="destinos.html" aria-current="page">Destinos do Erasmus</a></li>
+      <li><a href="fases.html">Fases do Erasmus</a></li>
+      <li><a href="erasmus.html">Afinal, o que é o Erasmus?</a></li>
+      <li><a href="sobre.html">Sobre o projeto</a></li>
+    </ul>
+  </nav>
+  <main>
+    <h1>Wrocław, Polónia</h1>
+    <img src="img/fig03-wroclaw.png" alt="Praça principal de Wrocław." class="imagem-destaque">
+    <p>Bem-vindo à Polónia! Wrocław foi a cidade de Erasmus da Joana. Vais conhecer agora a história dela.</p>
+    <section id="jogo-destino" data-destino="wroclaw">
+      <h2 class="pergunta-texto"></h2>
+      <ul class="opcoes-sentimentos"></ul>
+      <div class="resultado escondido"><strong></strong></div>
+      <div class="desenvolvimento escondido">
+        <h2>Desenvolvimento</h2>
+        <p class="dev-texto"></p>
+        <h3>O que fez</h3>
+        <p class="dev-oquefez"></p>
+        <h3 class="conselho-titulo">Um conselho para ti</h3>
+        <p class="dev-conselho"></p>
+        <div class="area-audio" style="margin-top:1.5rem;">
+          <button class="btn-audio" type="button">🔊 Clica aqui para ouvires!</button>
+        </div>
+      </div>
+    </section>
+    <nav class="nav-paginas">
+      <a href="destinos.html" class="btn btn-secundario">← Voltar a escolher um destino</a>
+      <a href="fases.html" class="btn btn-primario">Fases do Erasmus →</a>
+    </nav>
+  </main>
+  <footer><p>Martim Alexandre Pinheiro David Miranda · NOVA FCSH · 2026/2027</p></footer>
+  <script src="js/script.js"></script>
+</body>
+</html>

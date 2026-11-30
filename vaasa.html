@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vaasa, Finlândia — Home is wherever you are</title>
+  <meta name="description" content="A história da Ana em Vaasa, Finlândia. Que problema achas que ela encontrou?">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <nav class="navbar" aria-label="Navegação principal">
+    <a href="index.html" class="logo" aria-label="Home is wherever you are — Página inicial">Home is<br>wherever<br>you are</a>
+    <button class="hamburguer" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-principal">☰</button>
+    <ul class="nav-links" id="menu-principal">
+      <li><a href="destinos.html" aria-current="page">Destinos do Erasmus</a></li>
+      <li><a href="fases.html">Fases do Erasmus</a></li>
+      <li><a href="erasmus.html">Afinal, o que é o Erasmus?</a></li>
+      <li><a href="sobre.html">Sobre o projeto</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <h1>Vaasa, Finlândia</h1>
+
+    <img src="img/fig05-vaasa.png" alt="Ilustração da cidade de Vaasa, Finlândia, com a sua igreja vermelha rodeada de árvores e o mar ao fundo." class="imagem-destaque" width="960" height="540">
+
+    <p>Viemos um pouco mais para norte, desta vez para o frio país da Finlândia. A Ana foi para Vaasa, uma pequena cidade na costa da Finlândia. Agora vais conhecer melhor como foi a sua experiência.</p>
+
+    <section id="jogo-destino" data-destino="vaasa" aria-label="Jogo sobre o destino Vaasa">
+      <h2 class="pergunta-texto" style="font-size:1.15rem;"></h2>
+      <ul class="opcoes-sentimentos"></ul>
+      <div class="resultado escondido" role="status" aria-live="polite">
+        <strong></strong>
+      </div>
+
+      <div class="desenvolvimento escondido">
+        <h2>Desenvolvimento</h2>
+        <p class="dev-texto"></p>
+        <h3>O que fez</h3>
+        <p class="dev-oquefez"></p>
+        <h3 class="conselho-titulo">Um conselho para ti</h3>
+        <p class="dev-conselho"></p>
+
+        <div class="area-audio" style="margin-top:1.5rem;">
+          <button class="btn-audio" type="button" aria-label="Ouvir o testemunho da Ana">
+            🔊 Clica aqui para ouvires!
+          </button>
+          <p style="font-size:0.85rem; margin-top:0.5rem; opacity:0.75;">(Áudio com transcrição — placeholder para o ficheiro de som)</p>
+        </div>
+      </div>
+    </section>
+
+    <nav class="nav-paginas" aria-label="Navegação entre páginas">
+      <a href="destinos.html" class="btn btn-secundario">← Voltar a escolher um destino</a>
+      <a href="fases.html" class="btn btn-primario">Fases do Erasmus →</a>
+    </nav>
+  </main>
+
+  <footer>
+    <p>Martim Alexandre Pinheiro David Miranda · Design de Interação · NOVA FCSH · 2026/2027</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
